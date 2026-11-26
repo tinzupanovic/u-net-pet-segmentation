@@ -1,0 +1,32 @@
+[project]
+name = "pet-segmentation"
+version = "0.1.0"
+description = "Oxford-IIIT Pet segmentation with a scratch U-Net and a pretrained ResNet18 U-Net"
+authors = [
+    {name = "Tin",email = "106931403+tinzupanovic@users.noreply.github.com"}
+]
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "torch (>=2.14.0,<3.0.0)",
+    "matplotlib (>=3.11.1,<4.0.0)",
+    "pandas (>=3.0.5,<4.0.0)",
+    "numpy (>=2.5.3,<3.0.0)",
+    "torchvision (>=0.29.0,<0.30.0)",
+    "pillow (>=12.3.0,<13.0.0)"
+]
+
+[project.scripts]
+pet-segmentation = "pet_segmentation.__main__:main"
+
+[tool.poetry]
+packages = [{include = "pet_segmentation", from = "src"}]
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
+
+[dependency-groups]
+dev = [
+    "ipykernel (>=7.3.0,<8.0.0)"
+]

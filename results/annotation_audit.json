@@ -1,0 +1,56 @@
+{
+  "split": "test",
+  "images": 3669,
+  "missing_foreground": [
+    {
+      "index": 1093,
+      "image_id": "Egyptian_Mau_20",
+      "pet_pixels": 0,
+      "border_pixels": 0,
+      "all_background": true
+    },
+    {
+      "index": 1690,
+      "image_id": "japanese_chin_199",
+      "pet_pixels": 0,
+      "border_pixels": 0,
+      "all_background": true
+    },
+    {
+      "index": 1858,
+      "image_id": "keeshond_7",
+      "pet_pixels": 0,
+      "border_pixels": 0,
+      "all_background": true
+    },
+    {
+      "index": 2292,
+      "image_id": "Persian_259",
+      "pet_pixels": 0,
+      "border_pixels": 0,
+      "all_background": true
+    },
+    {
+      "index": 2837,
+      "image_id": "saint_bernard_60",
+      "pet_pixels": 0,
+      "border_pixels": 0,
+      "all_background": true
+    },
+    {
+      "index": 2856,
+      "image_id": "saint_bernard_78",
+      "pet_pixels": 0,
+      "border_pixels": 0,
+      "all_background": true
+    },
+    {
+      "index": 3473,
+      "image_id": "wheaten_terrier_195",
+      "pet_pixels": 0,
+      "border_pixels": 0,
+      "all_background": true
+    }
+  ],
+  "annotations_modified": false
+}

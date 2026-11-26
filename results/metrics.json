@@ -1,0 +1,81 @@
+{
+  "source": "Saved outputs in notebooks/exploration.ipynb; not a new training or test run",
+  "dataset": "Oxford-IIIT Pet",
+  "test_images": 3669,
+  "train_images": 2944,
+  "validation_images": 736,
+  "class_mapping": {
+    "0": "pet",
+    "1": "background",
+    "2": "border"
+  },
+  "input_size": [
+    256,
+    256
+  ],
+  "selection_criterion": "highest validation macro IoU",
+  "test_annotation_exclusions": [],
+  "precision_note": "Per-class test metrics and test mean Dice were displayed to four decimals in the notebook. Test losses, test mean IoU, and validation mean IoU retain recorded precision.",
+  "models": [
+    {
+      "model": "Scratch U-Net",
+      "selected_epoch": 2,
+      "checkpoint_filename": "baseline_epoch_02.pt",
+      "parameters": 31031875,
+      "validation_mean_iou": 0.3934573953504344,
+      "test_loss": 0.7063344377495346,
+      "test_mean_iou": 0.3900840513180088,
+      "test_mean_dice": 0.4913,
+      "test_per_class": {
+        "pet": {
+          "iou": 0.4834,
+          "dice": 0.6517,
+          "precision": 0.652,
+          "recall": 0.6514
+        },
+        "background": {
+          "iou": 0.6807,
+          "dice": 0.81,
+          "precision": 0.7395,
+          "recall": 0.8955
+        },
+        "border": {
+          "iou": 0.0062,
+          "dice": 0.0123,
+          "precision": 0.5151,
+          "recall": 0.0062
+        }
+      }
+    },
+    {
+      "model": "ResNet18 U-Net",
+      "selected_epoch": 3,
+      "checkpoint_filename": "resnet18_unet_epoch_03.pt",
+      "parameters": 14342403,
+      "validation_mean_iou": 0.7668425282952166,
+      "test_loss": 0.2161897310170272,
+      "test_mean_iou": 0.7732785598823891,
+      "test_mean_dice": 0.8606,
+      "test_per_class": {
+        "pet": {
+          "iou": 0.8634,
+          "dice": 0.9267,
+          "precision": 0.9104,
+          "recall": 0.9436
+        },
+        "background": {
+          "iou": 0.925,
+          "dice": 0.961,
+          "precision": 0.9492,
+          "recall": 0.9732
+        },
+        "border": {
+          "iou": 0.5314,
+          "dice": 0.694,
+          "precision": 0.7851,
+          "recall": 0.6219
+        }
+      }
+    }
+  ]
+}
